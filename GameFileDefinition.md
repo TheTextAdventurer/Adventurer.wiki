@@ -1,4 +1,3 @@
-# Game File Definition
 The following text describes the structure of an Adventure International game in the **Scott Free** format, and is taken from https://www.ifarchive.org/if-archive/scott-adams/interpreters/scottfree/scott.zip, located at the [The Interactive Fiction Archive](https://www.ifarchive.org/index.html)
 
 ***
