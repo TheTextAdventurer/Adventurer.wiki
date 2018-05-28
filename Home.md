@@ -13,4 +13,4 @@ Notes, thoughts and maps of the Scott Adams games.
 
 
 ## Resources
-[Game file definition](GameFileDefinition) 
+[Game file definition](GameFileDefinition) - Structure of the DAT file.
