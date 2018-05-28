@@ -8,7 +8,7 @@ Notes, thoughts and maps of the Scott Adams games.
 * [ADV02 Pirate Adventure](PirateAdventure)
 * [ADV03 Mission Impossible](MissionImpossible)
 * [ADV04 Voodoo Castle](VoodooCastle)
-* [ADV05 The Count](The Count)
+* [ADV05 The Count](TheCount)
 * [ADV06 Strange Odyssey](StrangeOdyssey)
 
 
