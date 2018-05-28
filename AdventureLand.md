@@ -18,4 +18,4 @@ There are a number of player actions that will render the game unbeatable, and d
 6. DROPPING THE MIRROR - drop the \*MAGIC MIRROR\* without the \*Thick PERSIAN RUG\* being present in that room will break the mirror.
 7. DISMAL SWAMP - entering the dismal swamp with the \*Thick PERSIAN RUG\* will ruin it, turning it into a "Muddy worthless old rug"
 8. LAMP RUBBING - rubbing the lamp a third time will cause the genie to take a treasure item out the game (and kill you).
-9. FISH - get the *GOLDEN FISH* without the bottle of water will kill them.
+9. FISH - get the \*GOLDEN FISH\* without the bottle of water will kill them.
