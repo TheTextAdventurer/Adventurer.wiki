@@ -10,6 +10,8 @@ Notes, thoughts and maps of the Scott Adams games.
 * [ADV04 Voodoo Castle](VoodooCastle)
 * [ADV05 The Count](TheCount)
 * [ADV06 Strange Odyssey](StrangeOdyssey)
+* [ADV08 Mystery Fun House](MysteryFunHouse)
+* [ADV09 Pyramid Of Doom](PyramidOfDoom)
 
 
 ## Resources
