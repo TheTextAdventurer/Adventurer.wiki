@@ -1,12 +1,23 @@
-The following text describes the structure of an Adventure International game in the **Scott Free** format, and is based on text from https://www.ifarchive.org/if-archive/scott-adams/interpreters/scottfree/scott.zip, located at the [The Interactive Fiction Archive](https://www.ifarchive.org/index.html)
+# Game File Definition
 
-***
+The ScottFree game format is text file comprised of the following structures:
 
-## Game
+1. Header - information required to configure the game and process the cotent 
+1. Actions - collections of conditions and actions, which drive the game
+1. Words - verbs and nouns recognised by the game
+1. Rooms - rooms in the game
+1. Messages - messages outputted by the game, used by actions
+1. Items - objects in the game the player can interact with
+1. Action Comments - descriptions of Events, sometimes used
+1. Footer - information about the game
 
-### Header
+** File Format **
 
-A game consists of a header of 14 values each apparently 16 bit
+
+
+## Header
+
+A game consists of a header of 12 values:
 
 1. Unknown
 1. Number of items
@@ -20,7 +31,6 @@ A game consists of a header of 14 values each apparently 16 bit
 1. Time light source lasts. This counts down every time item 9 is in game. Brian Howarths games allow -1 for never run down. When it runs out the light item (9) is dumped in room 0 and a look done. Messages vary between interpreters and include things like 'Your light is flickering and dying' as well as 'Light runs out in %d turns'.
 1. Number of Messages
 1. Room you must put treasure in to score points. Not all games use the treasure system for scoring
-1. Unknown
 
 All the number of something values are the last item to be read counting from 0. Thus 3 messages, means messages 0, 1, 2 and 3.
 
@@ -31,7 +41,7 @@ A game has 16 (maybe more) binary flags, and 8 (maybe more counters). A few
 later games seem to have 2 (maybe more) values to store location numbers in
 temporarily - eg Yoho spell in Claymorgue.
 
-### Game Actions
+## Game Actions
 Following the header is a list of game actions. Each is comprised of 8 numbers, taking the form:
 
 * 150*verb+noun
@@ -39,7 +49,7 @@ Following the header is a list of game actions. Each is comprised of 8 numbers, 
 * 150*action1+action2
 * 150*action3+action4
 
-#### Conditions
+### Conditions
 Condition ID | Description | Number args	|	Arg1
 ----|------|----|-----
 1	|	Item <arg> carried	|	1	|	ItemID
@@ -62,7 +72,7 @@ Condition ID | Description | Number args	|	Arg1
 18	|	Object not in initial room	|	0	|	-
 19	|	CurrentCounter = <arg>	|	1	|	Number
 
-#### Actions
+### Actions
 
 
 Action ID | Description | Number args	|	Arg1	|	Arg2
@@ -112,27 +122,30 @@ Action ID | Description | Number args	|	Arg1	|	Arg2
 
 
 	
-### Words
+## Words
 
 This is followed by the words with verbs and nouns interleaved. A word with a \* at the beginning is a synonym for the word above. Verb 1 is GO, verb 10 is GET, verb 18 is DROP (always). Nouns 1-6 are directions.
 
-### Rooms
+## Rooms
 
 This is followed by the rooms. Each room is 6 exits (north south east west up down) followed by a text string.
 
-### Messages
+## Messages
 
 Then come the messages, stored as a list of strings.
 
-### Items
+## Items
 
 Next come the items in the format item text then location. Item text may end with /TEXT/. This text is not printed but means that an automatic get/drop will be done for 'GET/DROP TEXT' on this item. Item names beginning with '\*' are treasures. The '\*' is printed. If you put all treasures in the treasure room (in the header) and 'SCORE' the game finishes with a well done message. Item location -1 is the inventory (255 on C64 and Spectrum tape games) and 0 means not in play in every game I've looked at. The lamp (always object 9) behaviour supports this belief.
 
-### Action Comments
+## Action Comments
 
 A set of strings follow this. In order they match to each line of verb/noun actions, and are comments. The Spectrum and C64 tape system where the database is compiled into the program has no comments.
 
-### Footer
+## Footer
 
 Finally three values follow which are version, adventure number and an unknown magic number. 
 
+# Acknowledgements
+
+The above text is s based on text from https://www.ifarchive.org/if-archive/scott-adams/interpreters/scottfree/scott.zip, located at the [The Interactive Fiction Archive](https://www.ifarchive.org/index.html)
