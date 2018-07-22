@@ -30,16 +30,13 @@ A game consists of a header of 12 values:
 1. Number of rooms
 1. Maximum a player can carry
 1. Starting Room
-1. Total Treasures (*)
+1. Total Treasures
 1. Word Length (only seen 3,4 or 5)
 1. Time light source lasts. This counts down every time item 9 is in game. Brian Howarths games allow -1 for never run down. When it runs out the light item (9) is dumped in room 0 and a look done. Messages vary between interpreters and include things like 'Your light is flickering and dying' as well as 'Light runs out in %d turns'.
 1. Number of Messages
 1. Room you must put treasure in to score points. Not all games use the treasure system for scoring
 
 All the number of something values are the last item to be read counting from 0. Thus 3 messages, means messages 0, 1, 2 and 3.
-
-(*) This can be calculated in game. What happens if the number is wrong
-I don't know. I've found no games that it occurs in.
 
 A game has 16 (maybe more) binary flags, and 8 (maybe more counters). A few
 later games seem to have 2 (maybe more) values to store location numbers in
