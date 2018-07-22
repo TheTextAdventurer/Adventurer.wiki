@@ -31,14 +31,15 @@ A game has 16 (maybe more) binary flags, and 8 (maybe more counters). A few
 later games seem to have 2 (maybe more) values to store location numbers in
 temporarily - eg Yoho spell in Claymorgue.
 
-Following the header is a list of game actions. Each is of the form
+### Game Actions
+Following the header is a list of game actions. Each is comprised of 8 numbers, taking the form:
 
 * 150*verb+noun
 * 5 repeats of condition+20*value
 * 150*action1+action2
 * 150*action3+action4
 
-### Conditions
+#### Conditions
 Condition ID | Description | Number args	|	Arg1
 ----|------|----|-----
 1	|	Item <arg> carried	|	1	|	ItemID
@@ -61,7 +62,7 @@ Condition ID | Description | Number args	|	Arg1
 18	|	Object not in initial room	|	0	|	-
 19	|	CurrentCounter = <arg>	|	1	|	Number
 
-### Actions
+#### Actions
 
 
 Action ID | Description | Number args	|	Arg1	|	Arg2
