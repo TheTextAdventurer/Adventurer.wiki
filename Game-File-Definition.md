@@ -125,23 +125,58 @@ Action ID | Description | Number args	|	Arg1	|	Arg2
 	
 ## Words
 
-This is followed by the words with verbs and nouns interleaved. A word with a \* at the beginning is a synonym for the word above. Verb 1 is GO, verb 10 is GET, verb 18 is DROP (always). Nouns 1-6 are directions.
+This section consists of string values - verbs and nouns interleaved. A word with a \* at the beginning is a synonym for the word above. Verb 1 is GO, verb 10 is GET, verb 18 is DROP (always). Nouns 1-6 are directions.
 
+For example, the first eight word entries of Adventure Land are:
+
+"AUT"
+"ANY"
+"GO"
+"NORTH"
+"*ENT"
+"SOUTH"
+"*RUN"
+"EAST"
+
+An unpack into
+
+Verb|Noun
+----|----
+AUT | ANY
+GO  | NORTH
+*ENT | SOUTH
+*RUN | EAST
 ## Rooms
 
-This is followed by the rooms. Each room is 6 exits (north south east west up down) followed by a text string.
+Each room entry consists of is 6 exits (corresponding north south east west up down) followed by a text string describing the room.
+
+If greater than 0, the exit number refers to the ID of the room.
+
+A room description that doesn't begin with an \* will have the phrase "I'm in a" pre-pended to it when viewed in the game, for example:
+
+> "royal anteroom"
+
+Will be displayed as
+
+> I'm in a royal anteroom
 
 ## Messages
 
-Then come the messages, stored as a list of strings.
+A list of strings.
 
 ## Items
 
-Next come the items in the format item text then location. Item text may end with /TEXT/. This text is not printed but means that an automatic get/drop will be done for 'GET/DROP TEXT' on this item. Item names beginning with '\*' are treasures. The '\*' is printed. If you put all treasures in the treasure room (in the header) and 'SCORE' the game finishes with a well done message. Item location -1 is the inventory (255 on C64 and Spectrum tape games) and 0 means not in play in every game I've looked at. The lamp (always object 9) behaviour supports this belief.
+A string followed by a number, on the same line, for example,
+
+> "*GOLD CROWN*/CRO/" 22 
+
+The string contains the item's description and may end with /TEXT/. This text is not printed but means that an automatic get/drop will be done for 'GET/DROP TEXT' on this item. /TEXT/ must correspond to an existing Noun.
+
+Item names beginning with '\*' are treasures. The '\*' is printed. If you put all treasures in the treasure room (in the header) and 'SCORE' the game finishes with a well done message. Item location -1 is the inventory (255 on C64 and Spectrum tape games) and 0 means not in play in every game I've looked at. The lamp (always object 9) behaviour supports this belief.
 
 ## Action Comments
 
-A set of strings follow this. In order they match to each line of verb/noun actions, and are comments. The Spectrum and C64 tape system where the database is compiled into the program has no comments.
+A list of string that correspond to each action, not always used.
 
 ## Footer
 
