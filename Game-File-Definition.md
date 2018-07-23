@@ -148,9 +148,7 @@ GO  | NORTH
 *RUN | EAST
 ## Rooms
 
-Each room entry consists of is 6 exits (corresponding north south east west up down) followed by a text string describing the room.
-
-If greater than 0, the exit number refers to the ID of the room.
+Each room entry consists of 6 digits defining exits, followed by a text string describing the room. The exit digits, when greater than 0 indicate the index of the room they lead to, and correspond to the directions North, South, East, West, Up and Down.
 
 A room description that doesn't begin with an \* will have the phrase "I'm in a" pre-pended to it when viewed in the game, for example:
 
@@ -159,6 +157,8 @@ A room description that doesn't begin with an \* will have the phrase "I'm in a"
 Will be displayed as
 
 > I'm in a royal anteroom
+
+The first entry is always the inventory room, where out of game items are stored and should not be accessible to the player.
 
 ## Messages
 
