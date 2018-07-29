@@ -8,4 +8,5 @@
 
 **Game Information**
 
-assa
+[Adventure Land](Adventure-Land)
+[Pyramid of Doom](Pyramid-of-Doom)
