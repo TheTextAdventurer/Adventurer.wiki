@@ -89,3 +89,5 @@ The last 2 numbers, actions, break down as follows:
 |-------------|-------|-------|
 |17612|88|12|
 |0|0|
+
+From the list of actions on [Game File Definition](Game-File-Definition), we can see tat
