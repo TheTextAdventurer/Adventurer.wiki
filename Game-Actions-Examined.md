@@ -87,7 +87,7 @@ The last 2 numbers, actions, break down as follows:
 
 |Action Number|Action1|Action2|
 |-------------|-------|-------|
-|17612|88|12|
+|17612|117|62|
 |0|0|
 
-From the list of actions on [Game File Definition](Game-File-Definition), we can see tat
+From the list of actions on [Game File Definition](Game-File-Definition), we can see that the first action 117 is to "Print action 66" and that the second 62 is "Item put in room" put in room, therefore 8 is the item and 10 is the room.
