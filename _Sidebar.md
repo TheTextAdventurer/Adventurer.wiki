@@ -1,4 +1,4 @@
-[Home](/wiki/)
+[Home](/TheTextAdventurer/Adventurer/wiki)
 
 **Data Format**
 
