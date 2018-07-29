@@ -50,6 +50,8 @@ Following the header is a list of game actions. Each is comprised of 8 numbers, 
 * 150*action1+action2
 * 150*action3+action4
 
+For more information, look [here](Game-Actions-Examined).
+
 ### Conditions
 Condition ID | Description | Number args	|	Arg1
 ----|------|----|-----
