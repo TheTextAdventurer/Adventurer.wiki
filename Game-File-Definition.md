@@ -45,10 +45,10 @@ temporarily - eg Yoho spell in Claymorgue.
 ## Game Actions
 Following the header is a list of game actions. Each is comprised of 8 numbers, taking the form:
 
-* 150*verb+noun
-* 5 repeats of condition+20*value
-* 150*action1+action2
-* 150*action3+action4
+* ActionType
+* Condition * 5
+* Actions 1 and 2
+* Actions 3 and 4
 
 For more information, look [here](Game-Actions-Examined).
 
