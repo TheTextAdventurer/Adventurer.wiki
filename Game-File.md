@@ -1,4 +1,4 @@
-The game files used by the [Adventurer application](https://github.com/TheTextAdventurer/Adventurer) are in the **Scott Free**, which consists of data arranged into groups that define various items used in the game.
+The game files, also known as DAT files, used by the [Adventurer application](https://github.com/TheTextAdventurer/Adventurer) are in the **Scott Free**, which consists of data arranged into groups that define various items used in the game.
 
 The data is stored as either a number or string, and can separated by a space or carriage return. A string is any characters (except inverted commas) enclosed by inverted commas, and a number is just that.
 
@@ -28,3 +28,25 @@ The locations of items 2 - 8 are dependant upon the values specified in the head
 1. **Items** - begins at Messages end + 1, and end at Messages end + 1 + the header value for number of Items.
 1. **Action comments** - begins at Items end + 1, and end at Items end + 1 + the header value for number of Actions.
 1. **Footer** - begins at Action Comments end + 1.
+
+## Game Files in more information
+
+The [Adventurer application](https://github.com/TheTextAdventurer/Adventurer) offers three command line switches that convert the game file into different formats that can be helpful in understanding the data format.
+
+The command
+
+> Adventurer.exe -fadv01.dat
+
+Will convert the DAT file into a commented XML file
+
+The command
+
+> Adventurer.exe -radv01.dat
+
+Will convert the DAT file into a uncommented XML file
+
+The command
+
+> Adventurer.exe -cadv01.dat
+
+Will add multiline comments to the DAT file
