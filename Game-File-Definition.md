@@ -11,14 +11,6 @@ The ScottFree game format is text file comprised of the following structures:
 1. Action Comments - descriptions of Events, sometimes used
 1. Footer - information about the game
 
-**File Format**
-
-Information is stored as either a number or string, and can separated by a space or carriage return. A string is any characters (except inverted commas) enclosed by inverted commas, and a number is just that.
-
-For example, the following is a definition for an item and consists of a string and number
-
-> "Evil smelling mud/MUD/"  1
-
 ## Header
 
 A game consists of a header of 12 values:
