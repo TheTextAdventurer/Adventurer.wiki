@@ -2,12 +2,14 @@
 
 **Data Format**
 
-[Game File Definition](Game-File-Definition)
+&nbsp;&nbsp;&nbsp;[Adventurer Game Files](Game-File)
 
-[Game Actions Examined](Game-Actions-Examined)
+&nbsp;&nbsp;&nbsp;[Game File Definition](Game-File-Definition)
+
+&nbsp;&nbsp;&nbsp;[Game Actions Examined](Game-Actions-Examined)
 
 **Game Information**
 
-[Adventure Land](Adventure-Land)
+&nbsp;&nbsp;&nbsp;[Adventure Land](Adventure-Land)
 
-[Pyramid of Doom](Pyramid-of-Doom)
+&nbsp;&nbsp;&nbsp;[Pyramid of Doom](Pyramid-of-Doom)
