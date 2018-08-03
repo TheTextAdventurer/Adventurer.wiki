@@ -37,16 +37,16 @@ The command
 
 > Adventurer.exe -fadv01.dat
 
-Will convert the DAT file into a commented XML file
+Will convert the file adv01.dat into a commented XML file.
 
 The command
 
 > Adventurer.exe -radv01.dat
 
-Will convert the DAT file into a uncommented XML file
+Will convert the file adv01.dat into a uncommented XML file.
 
 The command
 
 > Adventurer.exe -cadv01.dat
 
-Will add multiline comments to the DAT file
+Will add multiline comments to the file adv01.dat.
