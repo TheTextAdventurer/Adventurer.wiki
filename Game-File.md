@@ -1,4 +1,11 @@
-The game files used by the [Adventurer application](https://github.com/TheTextAdventurer/Adventurer) are in the **Scott Free**, which consists of string and numbers arranged into groups that define various items used in the game.
+The game files used by the [Adventurer application](https://github.com/TheTextAdventurer/Adventurer) are in the **Scott Free**, which consists of data arranged into groups that define various items used in the game.
+
+The data is stored as either a number or string, and can separated by a space or carriage return. A string is any characters (except inverted commas) enclosed by inverted commas, and a number is just that.
+
+For example, the following is a definition for an item and consists of a string and number
+
+> "Evil smelling mud/MUD/"  1
+
 
 It consists of the following groups:
 
