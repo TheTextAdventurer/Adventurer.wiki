@@ -97,4 +97,4 @@ An apparent drawback to this now emerges: having many conditions that require ar
 ### Continuing Actions
 There exists a special action, number 73, that when used allows actions that follow that have a NounVerb value of 0 to be executed as well.
 
-For example, action 157 of [Adventure Land][Adventure-Land] makes use of action 73 when the player drops water. The first account executes the drop water action and the second checks to see if the \*fire stone\* is present in the room and if it is performs more actions.
+For example, action 157 of [Adventure Land](Adventure-Land) makes use of action 73 when the player drops water. The first account executes the drop water action and the second checks to see if the \*fire stone\* is present in the room and if it is performs more actions.
