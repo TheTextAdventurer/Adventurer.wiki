@@ -47,25 +47,25 @@ For more information, look [here](Game-Actions-Examined).
 ### Conditions
 Condition ID | Description | Number args	|	Arg1
 ----|------|----|-----
-1	|	Item <arg> carried	|	1	|	ItemID
-2	|	Item <arg> in room with player	|	1	|	ItemID
-3	|	Item <arg> carried or in room with player	|	1	|	ItemID
-4	|	In room <arg>	|	1	|	RoomID
-5	|	Item <arg> not in room with player	|	1	|	ItemID
-6	|	Item <arg> not carried	|	1	|	ItemID
-7	|	Not in room <arg>	|	1	|	RoomID
-8	|	BitFlag <arg> is set. 	|	1	|	Bitflag number
-9	|	BitFlag <arg> is cleared	|	1	|	Bitflag number
+1	|	Item \<arg\> carried	|	1	|	ItemID
+2	|	Item \<arg\> in room with player	|	1	|	ItemID
+3	|	Item \<arg\> carried or in room with player	|	1	|	ItemID
+4	|	In room \<arg\>	|	1	|	RoomID
+5	|	Item \<arg\> not in room with player	|	1	|	ItemID
+6	|	Item \<arg\> not carried	|	1	|	ItemID
+7	|	Not in room \<arg\>	|	1	|	RoomID
+8	|	BitFlag \<arg\> is set. 	|	1	|	Bitflag number
+9	|	BitFlag \<arg\> is cleared	|	1	|	Bitflag number
 10	|	Something carried	|	0	|	-
 11	|	Nothing carried		|	0	|	-
-12	|	Item <arg> not carried nor in room with player	|	1	|	ItemID
-13	|	Item <arg> is in game [not in room 0]	|	1	|	ItemID
-14	|	Item <arg> is not in game[in room 0]	|	1	|	ItemID
-15	|	CurrentCounter <= <arg>	|	1	|	Number
-16	|	CurrentCounter >= <arg>	|	1	|	Number
+12	|	Item \<arg\> not carried nor in room with player	|	1	|	ItemID
+13	|	Item \<arg\> is in game [not in room 0]	|	1	|	ItemID
+14	|	Item \<arg\> is not in game[in room 0]	|	1	|	ItemID
+15	|	CurrentCounter <= \<arg\>	|	1	|	Number
+16	|	CurrentCounter >= \<arg\>	|	1	|	Number
 17	|	Object still in initial room	|	0	|	-
 18	|	Object not in initial room	|	0	|	-
-19	|	CurrentCounter = <arg>	|	1	|	Number
+19	|	CurrentCounter = \<arg>\	|	1	|	Number
 
 ### Actions
 
@@ -73,18 +73,18 @@ Condition ID | Description | Number args	|	Arg1
 Action ID | Description | Number args	|	Arg1	|	Arg2
 ----|------|----|------|----
 0	|	Does nothing	|	-	|	-	|	-
-1-51	|	Print message 0-50. Some drivers add a space some add a newline.	|	0	|	-	|	-
-52	|	Get item <arg>. Checks if you can carry it first	|	1	|	ItemID	|	-
-53	|		Drops item <arg>	|	1	|	ItemID	|	-
-54	|		Moves to room <arg>	|	1	|	RoomID	|	-
-55	|		Item <arg> is removed from the game (put in room 0)	|	1	|	ItemID	|	-
+1-51	|	Print message a0-50. Some drivers add a space some add a newline.	|	0	|	-	|	-
+52	|	Get item \<arg\>. Checks if you can carry it first	|	1	|	ItemID	|	-
+53	|		Drops item \<arg\>	|	1	|	ItemID	|	-
+54	|		Moves to room \<arg\>	|	1	|	RoomID	|	-
+55	|		Item \<arg1\> is removed from the game (put in room 0)	|	1	|	Number|	-
 56	|		The darkness flag is set	|	0	|	-	|	-
 57	|		The darkness flag is cleared	|	0		|	-	|	-
-58	|		Bitflag <arg> is set	|	0	|	ItemID	|	-
+58	|		Bitflag \<arg1\> is set	|	0	|	Number	|	-
 59	|		The same as 55 (it seems - I'm cautious about this)	|	0	|	-	|	-
-60	|		BitFlag <arg> is cleared	|	0	|	-	|	-
+60	|		BitFlag \<arg1\> is cleared	|	1	|	Number	|	-
 61	|		Death. Dark flag cleared, player moved to last room	|	0	|	-	|	-
-62	|		Item <arg> put in room <arg>	|	1	|	ItemID	|	RoomID
+62	|		Item \<arg1\> put in room <argg>	|	1	|	ItemID	|	RoomID
 63	|		Game over. 	|	0	|	-	|	-
 64	|		Describe room	|	0	|	-	|	-
 65	|		Score	|	0	|	-	|	-
@@ -94,22 +94,22 @@ Action ID | Description | Number args	|	Arg1	|	Arg2
 69	|		Refill lamp (?)	|	0	|	-	|	-
 70	|		Screen is cleared. This varies by driver from no effect upwards	|	0	|	-	|	-
 71	|		Saves the game. Choices of filename etc depend on the driver alone.	|	0	|	-	|	-
-72	|		Swap item <arg1> and item <arg2> locations	|	2		|	ItemID	|	ItemID	
+72	|		Swap item \<arg1\> and item \<arg2\> locations	|	2		|	ItemID	|	ItemID	
 73	|		Continue with next line (the next line starts verb 0 noun 0)	|	0	|	-	|	-
-74	|		Take item <arg> - no check is done too see if it can be carried.	|	1	|	ItemID	|	-
-75	|		Put item <arg1> with item <arg2> - Not certain seems to do this from examination of Claymorgue	|	2		|	ItemID	|	ItemID	
+74	|		Take item \<arg\> - no check is done too see if it can be carried.	|	1	|	ItemID	|	-
+75	|		Put item \<arg1\> with item \<arg2\> - Not certain seems to do this from examination of Claymorgue	|	2		|	ItemID	|	ItemID	
 76	|		Look (same as 64 ?? - check)	|	0		|	-	|	-
 77	|		Decrement current counter. Will not go below 0	|	0	|	-	|	-
 78	|		Print current counter value. Some drivers only cope with 0-99 apparently	|	0	|	-	|	-
 79	|		Set current counter value	|	1	|	Counter Value|	-
 80	|		Swap location with current location-swap flag	|	0	|	-	|	-
-81	|		Select a counter. Current counter is swapped with backup counter <arg>	|	1	|	CounterID	|	-
-82	|		Add <arg> to current counter	|	1	|	Value	|	-
-83	|		Subtract <arg> from current counter	|	1		|	Value	|	-
+81	|		Select a counter. Current counter is swapped with backup counter \<arg\>	|	1	|	CounterID	|	-
+82	|		Add \<arg\> to current counter	|	1	|	Value	|	-
+83	|		Subtract \<arg\> from current counter	|	1		|	Value	|	-
 84	|		Echo noun player typed without CR	|	0	|	-	|	-
 85	|		Echo the noun the player typed	|		0	|	-	|	-
 86	|		CR	|	0	|	-	|	-
-87	|		Swap current location value with backup location-swap value <arg>	|	0	|	-	|	-
+87	|		Swap current location value with backup location-swap value \<arg\>	|	0	|	-	|	-
 88	|		Wait 2 seconds	|	0	|	-	|	-
 89	|	    SAGA - draw picture <n> (actually <n+number of rooms>, as each Look() draws picture <room number> automatically) Older spectrum driver - crashes Spectrum Seas of Blood - seems to start Fighting Fantasy combat mode	| 0	|	-	|	-
 90-101	|  Unused	|	0	|	-	|	-
