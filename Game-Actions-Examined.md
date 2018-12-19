@@ -92,7 +92,7 @@ The last 2 numbers, actions, break down as follows:
 
 From the list of actions on [Game File Definition](Game-File-Definition), we can see that the first action 117 is to "Print action 66" and that the second 62 is "Item put in room", therefore 8 is the item and 10 is the room.
 
-An apparent drawback to this now emerges: having many conditions that require arguments will reduce the number of arguments available to actions. However there exists a way around.
+An apparent drawback to this now emerges: having many conditions that require arguments will reduce the number of arguments available to actions. However there exists a way around by **continuing actions**.
 
 ### Continuing Actions
 There exists a special action, number 73, that when used allows actions that follow that have a NounVerb value of 0 to be executed as well.
