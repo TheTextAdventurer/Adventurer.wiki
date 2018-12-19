@@ -61,7 +61,7 @@ Action3 = Action34 / 150
 Action4 = Action34 % 150
 `
 
-Arguments for actions are stored in the 5 condition numbers.
+Arguments for actions are stored in the 5 condition numbers, if that condition is not used i.e. ConditionNumber == 0.
 
 For example, action 1 in the Scott Adams game Adventure Land contains the following Condition/Actions:
 
