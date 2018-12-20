@@ -109,7 +109,7 @@ Action ID | Description | Number args	|	Arg1	|	Arg2
 84	|		Echo noun player typed without CR	|	0	|	-	|	-
 85	|		Echo the noun the player typed	|		0	|	-	|	-
 86	|		CR	|	0	|	-	|	-
-87	|		Swap current location value with backup location-swap value \<arg\>	|	0	|	-	|	-
+87	|		Swap current location value with backup location-swap value \<arg\>	|	1	|	Value	|	-
 88	|		Wait 2 seconds	|	0	|	-	|	-
 89	|	    SAGA - draw picture <n>	| 0	|	-	|	-
 90-101	|  Unused	|	0	|	-	|	-
