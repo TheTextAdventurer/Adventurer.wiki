@@ -3,7 +3,7 @@
 The ScottFree game format is text file comprised of the following structures:
 
 1. Header - information required to configure the game and process the cotent 
-1. Actions - collections of conditions and actions, which drive the game
+1. Actions - collections of conditions and effectors, which drive the game
 1. Words - verbs and nouns recognised by the game
 1. Rooms - rooms in the game
 1. Messages - messages outputted by the game, used by actions
@@ -39,8 +39,8 @@ Following the header is a list of game actions. Each is comprised of 8 numbers, 
 
 * ActionType
 * Condition * 5
-* Actions 1 and 2
-* Actions 3 and 4
+* Effectors 1 and 2
+* Effectors 3 and 4
 
 For more information, look [here](Game-Actions-Examined).
 
@@ -67,10 +67,10 @@ Condition ID | Description | Number args	|	Arg1
 18	|	Object not in initial room	|	0	|	-
 19	|	CurrentCounter = \<arg>\	|	1	|	Number
 
-### Actions
+### Effectors
 
 
-Action ID | Description | Number args	|	Arg1	|	Arg2
+Effector ID | Description | Number args	|	Arg1	|	Arg2
 ----|------|----|------|----
 0	|	Does nothing	|	-	|	-	|	-
 1-51	|	Print message 0-50. Some drivers add a space some add a newline.	|	0	|	-	|	-
