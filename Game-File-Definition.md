@@ -63,8 +63,8 @@ Condition ID | Description | Number args	|	Arg1
 14	|	Item \<arg\> is not in game[in room 0]	|	1	|	ItemID
 15	|	CurrentCounter <= \<arg\>	|	1	|	Number
 16	|	CurrentCounter >= \<arg\>	|	1	|	Number
-17	|	Object still in initial room	|	0	|	-
-18	|	Object not in initial room	|	0	|	-
+17	|	Object still in initial room	|	1	|	ItemID
+18	|	Object not in initial room	|	1	|	ItemID
 19	|	CurrentCounter = \<arg>\	|	1	|	Number
 
 ### Effectors
