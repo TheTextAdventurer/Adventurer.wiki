@@ -65,7 +65,7 @@ Condition ID | Description | Number args	|	Arg1
 16	|	CurrentCounter >= \<arg\>	|	1	|	Number
 17	|	Object still in initial room	|	1	|	ItemID
 18	|	Object not in initial room	|	1	|	ItemID
-19	|	CurrentCounter = \<arg>\	|	1	|	Number
+19	|	CurrentCounter = \<arg>	|	1	|	Number
 
 ### Effectors
 
