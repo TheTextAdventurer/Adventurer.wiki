@@ -119,7 +119,7 @@ Effector ID | Description | Number args	|	Arg1	|	Arg2
 	
 ## Words
 
-This section consists of string values - verbs and nouns interleaved. A word with a \* at the beginning is a synonym for the word above. Verb 1 is GO, verb 10 is GET, verb 18 is DROP (always). Nouns 1-6 are directions.
+This section consists of string values - verbs and nouns interleaved. A word with a \* at the beginning is a synonym for the word above. Verb 1 is GO, verb 10 is GET, verb 18 is DROP (always). Nouns 1-6 are directions. Verb lists always begin with **AUT** and Noun lists always begin with **ANY**.
 
 For example, the first eight word entries of Adventure Land are:
 
