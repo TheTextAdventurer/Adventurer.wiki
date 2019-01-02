@@ -18,7 +18,7 @@ A game consists of a header of 12 values:
 1. Unknown
 1. Number of items
 1. Number of actions
-1. Number of Nouns and Verbs (one list is padded)
+1. Number of Nouns and Verbs (largest sized list * 2)
 1. Number of rooms
 1. Maximum a player can carry
 1. Starting Room
